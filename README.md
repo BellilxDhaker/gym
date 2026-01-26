@@ -2,9 +2,10 @@
 
 A modern fitness web application that allows users to explore exercises by body part, search for workouts, and view detailed exercise information including videos and similar exercises.
 
-## 🚀 Live Demo
 
-[![Live Demo](assets/preview.png)](https://goldsgymtn.netlify.app/)
+[![Golds Gym App Preview](assets/preview.png)](https://goldsgymtn.netlify.app/)
+
+🔗 **Live App:** https://goldsgymtn.netlify.app/
 
 ## ✨ Features
 
